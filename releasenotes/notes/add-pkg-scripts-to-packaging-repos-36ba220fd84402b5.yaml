@@ -1,0 +1,7 @@
+---
+features:
+  - |
+    The packaging profile's repository list now includes ``pkg-scripts``
+    (the ``~ubuntu-cloud-archive`` packaging scripts repository on
+    Launchpad). Running ``just repos packaging`` clones it alongside the
+    other packaging checkouts.
