@@ -301,6 +301,11 @@
       "url": "https://git.launchpad.net/~ubuntu-openstack-dev/ubuntu/+source/pg8000"
     },
     {
+      "name": "pkg-scripts",
+      "forge": "launchpad",
+      "url": "https://git.launchpad.net/~ubuntu-cloud-archive/+git/pkg-scripts"
+    },
+    {
       "name": "placement",
       "forge": "launchpad",
       "url": "https://git.launchpad.net/~ubuntu-openstack-dev/ubuntu/+source/placement"
